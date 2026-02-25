@@ -2,9 +2,11 @@
   "name": "weplayer-host",
   "version": "1.0.0",
   "description": "html5 video live server",
-  "main": "index.js",
+  "type": "module",
+  "main": "http.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "dev": "node http.js"
   },
   "repository": {
     "type": "git",
